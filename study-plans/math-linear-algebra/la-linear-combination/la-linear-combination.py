@@ -8,6 +8,5 @@ def linear_combination(vectors: list, coefficients: list) -> np.ndarray:
     c_arr = np.asarray(coefficients, dtype=np.float64)[:, None]
 
     out = c_arr * v_arr
-    print(out)
     return np.sum(out, axis=0)
     
